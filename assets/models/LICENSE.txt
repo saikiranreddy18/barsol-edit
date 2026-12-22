@@ -1,0 +1,1 @@
+selfie_segmenter.tflite: MediaPipe Selfie Segmenter by Google, Apache License 2.0 (full text in APACHE-2.0.txt). https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter
